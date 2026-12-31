@@ -1,0 +1,99 @@
+{
+  "best_model": "Gradient Boosting",
+  "rows_raw": 32581,
+  "rows_clean": 31493,
+  "rows_test": 6299,
+  "default_rate": 0.21598450449306195,
+  "flag_at": 0.2,
+  "models": [
+    {
+      "name": "Logistic Regression",
+      "cv_roc_auc": 0.7841252008146833,
+      "cv_spread": 0.007496498905333813,
+      "roc_auc": 0.7869376243107082,
+      "precision": 0.3969722455845248,
+      "recall": 0.6941176470588235,
+      "f1": 0.5050829320492242,
+      "brier": 0.126986180667529
+    },
+    {
+      "name": "Random Forest",
+      "cv_roc_auc": 0.8211586358285665,
+      "cv_spread": 0.010905288501110536,
+      "roc_auc": 0.8185857163274299,
+      "precision": 0.36783605418548104,
+      "recall": 0.7786764705882353,
+      "f1": 0.4996461429582449,
+      "brier": 0.12207659706834705
+    },
+    {
+      "name": "Gradient Boosting",
+      "cv_roc_auc": 0.8419274689292753,
+      "cv_spread": 0.009277212450426769,
+      "roc_auc": 0.8403939830639686,
+      "precision": 0.4886010362694301,
+      "recall": 0.6933823529411764,
+      "f1": 0.5732522796352584,
+      "brier": 0.09841646573688569
+    }
+  ],
+  "bands": [
+    {
+      "key": "low",
+      "name": "Low risk",
+      "lowest_score": 650,
+      "borrowers": 2561,
+      "predicted_default": 0.04881255074218173,
+      "actual_default": 0.05857087075361187
+    },
+    {
+      "key": "moderate",
+      "name": "Moderate risk",
+      "lowest_score": 600,
+      "borrowers": 1829,
+      "predicted_default": 0.14636232720387307,
+      "actual_default": 0.1487151448879169
+    },
+    {
+      "key": "high",
+      "name": "High risk",
+      "lowest_score": 550,
+      "borrowers": 1121,
+      "predicted_default": 0.2639866865105411,
+      "actual_default": 0.23550401427297057
+    },
+    {
+      "key": "very_high",
+      "name": "Very high risk",
+      "lowest_score": 300,
+      "borrowers": 788,
+      "predicted_default": 0.8575041315378227,
+      "actual_default": 0.8553299492385786
+    }
+  ],
+  "data_warning": {
+    "ratio": 0.31,
+    "borrowers": 2160,
+    "defaulted": 2160
+  },
+  "age_check": [
+    {
+      "group": "18-25",
+      "borrowers": 2893,
+      "actual_default": 0.22917386795713793,
+      "good_borrowers_flagged": 0.2022421524663677
+    },
+    {
+      "group": "26-35",
+      "borrowers": 2680,
+      "actual_default": 0.2048507462686567,
+      "good_borrowers_flagged": 0.19239793524167056
+    },
+    {
+      "group": "36-65",
+      "borrowers": 726,
+      "actual_default": 0.20385674931129477,
+      "good_borrowers_flagged": 0.1903114186851211
+    }
+  ]
+}

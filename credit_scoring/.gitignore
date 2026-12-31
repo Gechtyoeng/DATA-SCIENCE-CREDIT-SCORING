@@ -76,3 +76,9 @@ Thumbs.db
 # =========================
 
 .env
+
+# Web app
+node_modules/
+web/dist/
+__pycache__/
+.pytest_cache/

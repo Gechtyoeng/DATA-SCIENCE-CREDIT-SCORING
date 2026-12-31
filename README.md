@@ -5,6 +5,11 @@
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 ![Academic Project](https://img.shields.io/badge/Type-Academic%20Project-lightgrey)
 
+> **Expanded version:** this fork adds a rebuilt model that needs no credit history, a 300 to 850
+> score with reasons, an API, tests and a React interface. See
+> [credit_scoring/README.md](credit_scoring/README.md). The rest of this page describes the
+> original team project and its results.
+
 ## 🚀 Overview
 This project builds an **alternative credit scoring model** for **unbanked individuals in Cambodia** using machine learning and alternative financial indicators instead of relying only on traditional credit history.
 
